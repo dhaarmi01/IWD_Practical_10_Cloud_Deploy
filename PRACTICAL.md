@@ -1,0 +1,8 @@
+# Practical 10
+
+Deploy the final application to a cloud platform with a live URL
+
+This folder is a laboratory copy of the Intelligent Lab application, focused on
+Practical 10 of the Intelligent Web Designing journal. The same codebase also
+covers the neighbouring practicals in the 6–12 chain. It is a local repository
+only and has not been pushed to GitHub.
